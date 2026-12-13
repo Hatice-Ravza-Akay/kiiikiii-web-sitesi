@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KiiiKiii - İletişim</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-icerik">
+      <a href="index.html" class="logo">KiiiKiii</a>
+      <nav aria-label="Ana Menü">
+        <ul class="nav-listesi">
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="uyeler.html">Grup Üyeleri</a></li>
+          <li><a href="diskografi.html">Diskografi</a></li>
+          <li><a href="iletisim.html" class="aktif">İletişim</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="sayfa-baslik">
+      <div class="container">
+        <h1>İletişim</h1>
+        <p>Site veya grup hakkında mesaj bırakmak için formu doldurabilirsin.</p>
+      </div>
+    </section>
+
+    <section class="bolum">
+      <div class="container">
+        <form action="#" method="post" class="iletisim-formu">
+          <div class="form-alan">
+            <label for="ad">Ad Soyad</label>
+            <input type="text" id="ad" name="ad" required>
+          </div>
+
+          <div class="form-alan">
+            <label for="mail">E-posta</label>
+            <input type="email" id="mail" name="mail" required>
+          </div>
+
+          <div class="form-alan">
+            <label for="mesaj">Mesaj</label>
+            <textarea id="mesaj" name="mesaj" rows="4" required></textarea>
+          </div>
+
+          <button type="submit" class="buton ana-buton">Gönder</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-icerik">
+      <p>© 2026 KiiiKiii Tanıtım Sitesi</p>
+      <p>Web Teknolojileri Dönem Ödevi</p>
+    </div>
+  </footer>
+</body>
+</html>
